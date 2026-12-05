@@ -1,0 +1,8 @@
+.env
+__pycache__/
+ledger/*.jsonl
+data/processed/synthetic_*
+models/biobert-*
+.venv/
+multichain/
+chaindata/
